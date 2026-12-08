@@ -29,9 +29,11 @@ bar = im.getpixel((730, 80))      # #C4D2E1 — a clean spot; (300,80) sits on a
 page = im.getpixel((200, 300))    # #E7EDF5
 
 # 1) second tab ("Ask Gemini") — keep only the New Tab tab and window controls
-d.rectangle((840, 0, 974, 26), fill=tab)
+d.rectangle((840, 0, 974, 30), fill=tab)
+d.line((840, 31, 974, 31), fill=im.getpixel((900, 31)))  # keep the 1px antialiased edge
 # 2) extension icons in the toolbar, up to the separator before the profile
 d.rectangle((836, 36, 1000, 62), fill=bar)
+d.rectangle((1020, 36, 1057, 62), fill=bar)   # right-side extension avatar; keep the three-dot menu
 # 3) bookmark names/icons, keeping the apps-grid button at the far left
 d.rectangle((28, 66, 734, 96), fill=bar)
 # 4) profile avatar: copy each row from a clean neighbour so the page tone
