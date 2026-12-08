@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Cobalt Letter Theme",
+  "description": "A minimal, moody Chrome theme in cobalt, cool grey-blue and a slate anchor.",
+  "icons": {
+    "128": "logo/logo.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [47, 67, 89],
+      "frame_inactive": [59, 81, 105],
+      "toolbar": [196, 210, 225],
+      "tab_text": [47, 67, 89],
+      "tab_background_text": [231, 237, 245],
+      "tab_background_text_inactive": [231, 237, 245],
+      "bookmark_text": [47, 67, 89],
+      "toolbar_text": [47, 67, 89],
+      "toolbar_button_icon": [47, 67, 89],
+      "omnibox_background": [255, 255, 255],
+      "omnibox_text": [47, 67, 89],
+      "ntp_background": [231, 237, 245],
+      "ntp_text": [47, 67, 89],
+      "ntp_link": [62, 91, 133],
+      "ntp_header": [47, 67, 89],
+      "button_background": [147, 174, 206],
+      "button_background_secondary": [196, 210, 225]
+    },
+    "properties": {
+      "ntp_logo_alternate": 1,
+      "ntp_single_row_shortcuts": true
+    },
+    "color_scheme": "light",
+    "default_color_scheme": "light"
+  }
+}
