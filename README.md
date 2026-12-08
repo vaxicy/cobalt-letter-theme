@@ -56,7 +56,7 @@ Three choices keep it legible:
 |:-:|:-:|
 | <img src="https://raw.githubusercontent.com/vaxicy/cobalt-letter-theme/main/store-assets/screenshots/en/screenshot-1-browser.png" width="420" alt="Cobalt Letter new tab"> | <img src="https://raw.githubusercontent.com/vaxicy/cobalt-letter-theme/main/store-assets/screenshots/en/screenshot-2-introduction.png" width="420" alt="Cobalt Letter palette"> |
 
-The first screenshot is the real installed Chrome window: personal bookmarks, extension icons, the profile avatar and shortcut captions are covered with matching colours, while the browser frame, address bar and native new-tab layout stay untouched.
+The first screenshot is the real installed Chrome window. The AI Mode chips in the address bar and search pill, the two AI suggestion cards and other non-theme overlays are covered with matching colours, while the browser frame, address bar, native new-tab layout and the three shortcut icons stay untouched. The Google Doodle is preserved exactly as Chrome rendered it.
 
 ## Installation
 
@@ -105,7 +105,7 @@ py -3 scripts/prepare-native-screenshot.py  # redact the real screenshot -> 1280
 py -3 scripts/generate-store-assets.py      # introduction + promo tiles
 ```
 
-The redaction script covers identifying items with matching fills and copies each avatar row from a clean neighbour; the promo script embeds that same redacted screenshot with no shadow or backing plate.
+The redaction script covers non-theme overlays with matching fills and stretches the browser window to 1280×800 without letterbox bars; the promo script embeds that same redacted screenshot with no shadow or backing plate.
 
 ## License
 
